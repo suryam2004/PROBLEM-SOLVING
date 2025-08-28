@@ -1,0 +1,44 @@
+1. Array and String Manipulation
+
+Reverse a string without using built-in functions.
+
+Find the second largest number in an array.
+
+Remove duplicates from a sorted array.
+
+Check if a string is a palindrome.
+
+2. Mathematical Problems
+
+Check whether a number is prime.
+
+Print the Fibonacci series up to N terms.
+
+Find the GCD or LCM of two numbers.
+
+3. Sorting and Searching
+
+Implement bubble sort/selection sort.
+
+Binary search in a sorted array.
+
+4. Hashing and Frequency Counting
+
+Count the frequency of characters in a string.
+
+Find the element that appears once in an array where every other element appears twice.
+5. Pattern Printing
+
+Print a pyramid/star pattern.
+
+Print a number triangle.
+
+6. Basic Data Structures
+
+Implement a stack using an array.
+
+Check for balanced parentheses using a stack.
+
+Sample Question:
+
+Q: Write a program to check if two strings are anagrams of each other.
